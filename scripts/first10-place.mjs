@@ -1,6 +1,6 @@
 // 使い方: node scripts/first10-place.mjs top|bottom
 // 最初の10社の申し込み欄の置き場を切り替える。
-//   top    = 動画の後ろ + 値段・試用の表記を隠す(買うパネル 2 つ + meta description + og:description + 一覧ページの ¥7,200 の行)
+//   top    = 動画の後ろ + 値段・試用の表記を隠す(買うパネル 2 つ + meta description + og:description + 一覧ページの Skill Shelf の行ごと・meta の本数 5/6)
 //   bottom = データの扱いの後ろ + 値段・試用の表記は元のまま
 import fs from 'node:fs';
 const mode = process.argv[2];
@@ -31,14 +31,14 @@ for (const [attr, a, b] of [[D, descPrice, descFree], [O, ogPrice, ogFree]]) {
   else if (!html.includes(to)) { console.error('meta not found: ' + attr); process.exit(1); }
 }
 fs.writeFileSync(file, html);
-// 一覧ページ(docs/kintone/index.html)の AI Skill Shelf の行の値段
+// 一覧ページ(docs/kintone/index.html): top のとき AI Skill Shelf の行ごと隠し、meta の本数も 5 本に戻す(bottom で 6 本・行も出る)
 const listFile = new URL('../docs/kintone/index.html', import.meta.url);
 let list = fs.readFileSync(listFile, 'utf8');
-const rowOpen = '<span class="product-row__price">¥7,200 <span class="unit">';
-const rowHidden = '<span class="product-row__price" style="display:none" data-f10-hidden>¥7,200 <span class="unit">';
-const [from, to] = mode === 'top' ? [rowOpen, rowHidden] : [rowHidden, rowOpen];
-if (list.includes(from)) list = list.replace(from, to);
-else if (!list.includes(to)) { console.error('list price row not found'); process.exit(1); }
+const rowRe = /<li class="product-row"( style="display:none" data-f10-hidden)?>(\s*<a class="product-row__thumb" href="kintone-skillshelf\/">)/;
+if (!rowRe.test(list)) { console.error('list row not found'); process.exit(1); }
+list = list.replace(rowRe, (_, h, rest) => (mode === 'top' ? '<li class="product-row" style="display:none" data-f10-hidden>' : '<li class="product-row">') + rest);
+const [n1, n2] = mode === 'top' ? ['6 本', '5 本'] : ['5 本', '6 本'];
+list = list.replace(`PlugBits の kintone プラグイン ${n1}。`, `PlugBits の kintone プラグイン ${n2}。`).replace(`PlugBits の kintone プラグイン ${n1}。`, `PlugBits の kintone プラグイン ${n2}。`);
 fs.writeFileSync(listFile, list);
 console.log('first10 form placed:', mode);
 // 注: 実演動画の終わりのカード(「14 日間無料で試せます」)は切った版に差し替え済み。戻す: git show ba20db9:docs/kintone/kintone-skillshelf/media/demo-page.mp4 > docs/kintone/kintone-skillshelf/media/demo-page.mp4
