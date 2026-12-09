@@ -4,17 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Skill Shelf for kintone | PlugBits</title>
-<meta name="description" content="請求書を置くと、kintone に入ります。PDF や Excel を置いて、ボタンを 1 つ。AI が読んで、入れる内容を 1 枚にまとめます。人が「入れる」を押した時だけ、kintone に入ります。買い切り 税込 ¥7,200(kintone のドメインごと)。14 日間、無料で試せます。">
+<meta name="description" content="請求書を置くと、kintone に入ります。PDF や Excel を置いて、ボタンを 1 つ。AI が読んで、入れる内容を 1 枚にまとめます。人が「入れる」を押した時だけ、kintone に入ります。">
 <link rel="canonical" href="https://plugbits.app/kintone/kintone-skillshelf/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI Skill Shelf for kintone | PlugBits">
-<meta property="og:description" content="請求書を置くと、kintone に入ります。人が「入れる」を押した時だけ、kintone に入ります。買い切り 税込 ¥7,200(kintone のドメインごと)。14 日間、無料で試せます。">
+<meta property="og:description" content="請求書を置くと、kintone に入ります。人が「入れる」を押した時だけ、kintone に入ります。">
 <meta property="og:image" content="https://plugbits.app/kintone/og-kintone.png">
 <meta property="og:url" content="https://plugbits.app/kintone/kintone-skillshelf/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f6f8fb">
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "86511d1154774394986239de33d21882"}'></script><!-- End Cloudflare Web Analytics -->
 <link rel="stylesheet" href="../store.css">
+<style>
+/* F10 申し込み欄 */
+.f10-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.f10-field{margin:0 0 16px}
+.f10-field>label{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
+.f10-opt{font-size:12px;font-weight:600;color:var(--muted);background:#eef2f7;border-radius:999px;padding:1px 8px;margin-left:6px}
+.f10-form input[type=text],.f10-form input[type=email],.f10-form textarea{width:100%;min-height:44px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--text);font:inherit;font-size:16px;line-height:1.5}
+.f10-form textarea{resize:vertical}
+.f10-form input:focus,.f10-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.f10-hint{font-size:13px;color:var(--muted);margin:6px 0 0}
+.f10-suffix{display:flex;align-items:stretch}
+.f10-suffix input{border-top-right-radius:0!important;border-bottom-right-radius:0!important;border-right:0!important;min-width:0}
+.f10-suffix span{display:flex;align-items:center;padding:0 12px;background:#eef2f7;border:1px solid var(--line);border-radius:0 10px 10px 0;color:var(--muted);font-size:15px;white-space:nowrap}
+.f10-send{border:1px solid var(--accent);font-family:inherit;width:100%;min-height:50px;font-size:16px}
+.f10-send:disabled{opacity:.6;cursor:default}
+.f10-msg{display:none;margin:14px 0 0;padding:10px 14px;border-radius:10px;font-size:14px}
+.f10-ok{background:#eaf6ea;color:var(--ok);border:1px solid #c9e4ca}
+.f10-ng,.f10-bad{background:#fdecec;color:#a12622;border:1px solid #f4c7c5}
+[data-state=ok] .f10-ok,[data-state=ng] .f10-ng,[data-state=bad] .f10-bad{display:block}
+.f10-privacy{font-size:13px;color:var(--muted);margin:16px 0 0;line-height:1.7}
+.f10-lead{font-weight:700}
+.f10-cond-h{font-weight:600;margin-top:14px!important}
+.f10-asks,.f10-cond{margin-top:6px}
+.f10{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:26px 28px;margin-bottom:28px}
+.f10 .eyebrow{margin:0 0 4px}
+.f10 h2{font-size:20px;margin:0 0 14px;line-height:1.5}
+.f10-grid{display:grid;gap:26px}
+.f10-form{background:#f6f8fb;border:1px solid var(--line);border-radius:12px;padding:20px}
+@media(min-width:760px){.f10-form{padding:22px 24px}}
+</style>
 </head>
 <body>
 <main>
@@ -32,7 +62,61 @@
     </figure>
   </section>
 
-  <div class="buy-panel">
+  <!--F10-SLOT-TOP-->
+<!--F10-BEGIN-->
+<!-- 置き場の切替(1 行): node scripts/first10-place.mjs top|bottom   (top=動画の後ろ+買うパネルを隠す / bottom=データの扱いの後ろ+買うパネルは残す) -->
+<section class="f10" id="first10"><p class="eyebrow">申し込み</p><h2>最初の 10 社に、無料でお渡しします</h2><div class="f10-grid"><div><p class="f10-lead">期限はありません。</p>
+<p class="f10-ask">代わりに、2 つお願いがあります。</p>
+<ol class="f10-asks">
+<li>使った回数を見せてください。送られるのは数だけです(動かした回数・スキルの本数・使った人数)。スキルの中身、レコード、頼んだ文、添付、お名前は送られません。設定でいつでも切れます。</li>
+<li>1 か月ほど使った後に、30 分ほど話を聞かせてください。オンラインで構いません。</li>
+</ol>
+<p class="f10-cond-h">使える条件</p>
+<ul class="f10-cond">
+<li>kintone のスタンダードコース以上(プラグインが使えるコース)。</li>
+<li>kintone の管理者の方が入れられる事。</li>
+<li>AI の鍵(Anthropic か OpenAI)をご自分で用意できる事。AI の料金は別にかかります。</li>
+</ul></div>
+<form class="f10-form" id="f10-form" novalidate data-api="__FIRST10_API__">
+  <label class="f10-hp" aria-hidden="true">この欄は空のままにしてください<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+  <div class="f10-field"><label for="f10-co">会社名</label><input id="f10-co" name="company" type="text" autocomplete="organization" placeholder="株式会社 ○○" maxlength="100"></div>
+  <div class="f10-field"><label for="f10-dom">kintone のドメイン</label><div class="f10-suffix"><input id="f10-dom" name="domain" type="text" inputmode="url" autocapitalize="none" autocomplete="off" placeholder="abc-corp" maxlength="200"><span>.cybozu.com</span></div><p class="f10-hint">〇〇.cybozu.com の〇〇の部分だけをお書きください。</p></div>
+  <div class="f10-field"><label for="f10-mail">メールアドレス</label><input id="f10-mail" name="email" type="email" autocomplete="email" placeholder="name@example.co.jp" maxlength="200"></div>
+  <div class="f10-field"><label for="f10-job">試したい仕事 <span class="f10-opt">任意</span></label><textarea id="f10-job" name="job" rows="3" placeholder="例: 請求書の PDF を読んで、1 件登録する" maxlength="1000"></textarea></div>
+  <div class="f10-actions"><button type="submit" class="buy-button is-live f10-send">申し込む</button></div>
+  <p class="f10-msg f10-ok" role="status">届きました。メールでお返事します。</p>
+  <p class="f10-msg f10-bad" role="alert"></p>
+  <p class="f10-msg f10-ng" role="alert">送れませんでした。時間をおいて、もう一度お試しください。続けて失敗する時は、support@plugbits.app に同じ内容をお送りください。</p>
+  <p class="f10-privacy">会社名・ドメイン・メールアドレス・試したい仕事は、お返事と、無料の鍵をお渡しするためだけに使います。読むのは PlugBits の担当者だけで、第三者には渡しません。<br>お渡しに至らなかった場合、内容は 30 日で消します。<br>無料の鍵をお渡しした会社については、鍵の記録(ドメイン名・メールアドレス・お渡しの日)を、鍵の管理のために別に残します。</p>
+</form></div></section>
+<script>
+(function(){
+  var f=document.getElementById('f10-form'); if(!f) return;
+  var btn=f.querySelector('.f10-send'), bad=f.querySelector('.f10-bad');
+  function normDomain(v){
+    v=String(v||'').trim().toLowerCase().replace(/^[a-z][a-z0-9+.-]*:\/\//,'');
+    v=v.split(/[\/?#]/)[0].replace(/\.cybozu\.com\.?$/,'');
+    return /^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$/.test(v)?v:'';
+  }
+  function setState(s,t){ f.setAttribute('data-state',s); if(t!=null) bad.textContent=t; }
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); if(btn.disabled) return;
+    var company=f.company.value.trim(), domain=normDomain(f.domain.value), email=f.email.value.trim(), job=f.job.value.trim();
+    if(!company) return setState('bad','会社名をお書きください。');
+    if(!domain) return setState('bad','kintone のドメインは、〇〇.cybozu.com の〇〇の部分をお書きください(英数字とハイフン)。');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return setState('bad','メールアドレスをお確かめください。');
+    f.domain.value=domain; setState('',''); btn.disabled=true;
+    var ctl=new AbortController(), timer=setTimeout(function(){ctl.abort();},15000);
+    fetch(f.getAttribute('data-api'),{method:'POST',headers:{'Content-Type':'application/json'},signal:ctl.signal,
+      body:JSON.stringify({company:company,domain:domain,email:email,job:job,website:f.website.value})})
+      .then(function(r){ if(!r.ok) throw new Error('http '+r.status); setState('ok'); f.reset(); })
+      .catch(function(){ setState('ng'); btn.disabled=false; })
+      .finally(function(){ clearTimeout(timer); });
+  });
+})();
+</script>
+<!--F10-END-->
+  <div class="buy-panel" style="display:none" data-f10-hidden>
     <p class="price">買い切り 税込 ¥7,200 <span class="unit">(kintone のドメインごと)</span></p>
     <div class="buy-row">
       <a class="buy-button is-live" href="/kintone/dl/kintone-skillshelf-1.13.1.zip" download>14 日間、無料で試す</a>
@@ -89,7 +173,8 @@
     </ul>
   </section>
 
-  <div class="buy-panel">
+  <!--F10-SLOT-BOTTOM-->
+  <div class="buy-panel" style="display:none" data-f10-hidden>
     <div class="buy-row">
       <a class="buy-button is-live" href="/kintone/dl/kintone-skillshelf-1.13.1.zip" download>14 日間、無料で試す</a>
     </div>
