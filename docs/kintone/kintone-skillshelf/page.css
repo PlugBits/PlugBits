@@ -155,3 +155,13 @@ main{padding-bottom:56px}
 .steps3{list-style:none;margin:0;padding:0 0 16px;display:grid;gap:8px}.steps3 li{font-size:var(--fs-b);color:var(--sub);line-height:1.75;padding-left:0}.steps3 b{display:inline-block;min-width:3.2em;color:var(--blue);font-weight:400;margin-right:6px}
 .fr .win img{background:#fff}
 .cost-note{text-align:center;margin:10px 0 0;font-size:var(--fs-b);color:var(--sub)}
+
+/* 案 B: 使う流れの所に 作る→残る→直す */
+.steps-b{margin:44px auto 0;max-width:1040px}
+.steps-b .sb-h{text-align:center;margin-bottom:18px}.steps-b .sb-h h3{font-size:var(--fs-h2);margin:0 0 6px}.steps-b .sb-h p{color:var(--sub);font-size:var(--fs-b);margin:0}
+.steps-b .sb-g{display:grid;grid-template-columns:1.1fr 1fr;grid-template-areas:"ask ask" "steps fix";gap:22px 32px;align-items:start}
+.steps-b figure{margin:0}.steps-b .sb-ask{grid-area:ask;max-width:860px;justify-self:center;width:100%}.steps-b .sb-mid{grid-area:steps}.steps-b .sb-fix{grid-area:fix}
+.steps-b figcaption{font-size:14px;line-height:1.7;color:var(--ink);margin:0 0 8px}
+.steps-b figcaption b{color:var(--blue);font-weight:400;font-size:13px;margin-right:10px}
+.steps-b .win{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 14px 32px rgba(20,48,127,.13)}
+@media(max-width:860px){.steps-b .sb-g{grid-template-columns:1fr;grid-template-areas:"ask" "steps" "fix";gap:30px}.steps-b figcaption b{display:block;margin:0}}
