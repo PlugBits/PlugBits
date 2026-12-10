@@ -19,9 +19,9 @@ html = html.replace(/<div class="buy-panel"( style="display:none" data-f10-hidde
   mode === 'top' ? '<div class="buy-panel" style="display:none" data-f10-hidden>' : '<div class="buy-panel">');
 const D = 'name="description"', O = 'property="og:description"';
 const price = '買い切り 税込 ¥7,200(kintone のドメインごと)。14 日間、無料で試せます。';
-const descFree = 'あの人が休んでも、辞めても、やり方は kintone に残ります。残ったやり方は、誰でもそのまま使えます。AI が案を作り、人が「入れる」を押した時だけ、kintone に入ります。';
+const descFree = 'あの人が休んでも、辞めても、やり方は kintone に残ります。残ったやり方は、誰でもそのまま使えます。AI が案を作り、人が「入れる」を押した時だけ、kintone のレコードに登録されます。';
 const descPrice = descFree + price;
-const ogFree = 'あの人が休んでも、辞めても、やり方は kintone に残ります。AI が案を作り、人が「入れる」を押した時だけ、kintone に入ります。';
+const ogFree = 'あの人が休んでも、辞めても、やり方は kintone に残ります。AI が案を作り、人が「入れる」を押した時だけ、kintone のレコードに登録されます。';
 const ogPrice = ogFree + price;
 const meta = (attr, val) => `<meta ${attr} content="${val}">`;
 for (const [attr, a, b] of [[D, descPrice, descFree], [O, ogPrice, ogFree]]) {
