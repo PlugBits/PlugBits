@@ -89,7 +89,10 @@ section{padding:72px 0}
 .cc ul{margin:10px 0 0;padding-left:1.2em;font-size:var(--fs-b);line-height:1.85}
 .cc .note{color:var(--sub);margin-top:12px}
 /* データ・料金・FAQ */
-.dd{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.dd p{font-size:var(--fs-b);color:var(--sub);line-height:1.75}
+.dd{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.dd .dd-wide{grid-column:1/-1}.dd-ways{margin:10px 0;padding-left:1.2em;font-size:var(--fs-b);color:var(--sub);line-height:1.75}.dd-ways li{margin:6px 0}.dd-ways b{display:block;color:var(--ink,#222);font-weight:600}
+.faq .dd-ways b{color:inherit}
+.f10-ai{margin:-12px 0 26px;font-size:var(--fs-b);color:#e6ecff;line-height:1.75}.f10-ai p{margin:0 0 6px}.f10-ai ul{margin:0;padding-left:1.2em}.f10-ai li{margin:4px 0}.dd p{font-size:var(--fs-b);color:var(--sub);line-height:1.75}
 .cost{max-width:620px;margin:0 auto;text-align:center}
 .cost .big{font-size:var(--fs-h2);font-weight:700;line-height:1.7;margin:0}.cost p{font-size:var(--fs-b);color:var(--sub);line-height:1.75}.cost p:not(.big){margin-top:0}.cost .big+p:not(.big){margin-top:10px}
 .faq{max-width:760px;margin:0 auto;display:grid;gap:10px}

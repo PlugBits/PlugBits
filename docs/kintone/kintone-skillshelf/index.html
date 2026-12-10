@@ -80,7 +80,7 @@
 </div></div></section>
 
 <section id="safe"><div class="wrap"><div class="ctr sec-h"><h2>データの扱い</h2></div>
-<div class="dd"><div><h3>データの行き先</h3><p>業務のデータは、PlugBits のサーバーを通らず、kintone からご自分の鍵で AI の会社へ直接送ります。置いた添付も同じで、設定で「送らない」に切れます。</p></div>
+<div class="dd"><div class="dd-wide"><h3>データの行き先</h3><p>AI への送り方は 2 つあり、設定でお選びいただけます。</p><ul class="dd-ways"><li><b>こちらでご用意した AI をお使いの時(最初はこちらです)</b>頼んだ文・読んだレコード・置いた添付は、PlugBits のサーバーを通って、AI の会社(Anthropic)に送られます。PlugBits のサーバーは通すだけで、中身は残しません。残るのは、ドメイン名・日時・使った量の 3 つだけです。</li><li><b>ご自分の鍵をお使いの時</b>PlugBits のサーバーは通りません。kintone から AI の会社へ、そのまま送られます。</li></ul><p>こちらでご用意した AI では、送られた中身が AI の学習に使われる事はありません。<br>添付を AI に送りたくない時は、設定で「送らない」にしていただけます。</p></div>
 <div><h3>PlugBits に送る物</h3><p>ライセンスの確認のために、kintone のドメイン名と製品名だけを PlugBits のサーバーに送ります。</p></div>
 <div><h3>数えるのは、道具</h3><p>数える・照らす・番号を付ける、は AI ではなく道具がやります。同じ入力なら同じ答えです。</p></div></div></div></section>
 
@@ -93,14 +93,14 @@
 <section id="faq"><div class="wrap"><div class="ctr sec-h"><h2>よくある質問</h2></div>
 <div class="faq">
 <details open><summary>AI の鍵は、どう用意しますか。</summary><ol class="steps3"><li><b>作る</b>Anthropic か OpenAI の管理画面にログインし、API キーの画面で新しいキーを作って、コピーします。</li><li><b>料金</b>AI の料金は、AI Skill Shelf とは別に、その鍵の持ち主(AI の会社)にかかります。</li><li><b>入れる</b>プラグインの設定の「AI の呼び先」で Claude か OpenAI を選び、鍵の欄に貼って「保存」します。</li></ol></details>
-<details><summary>データは、どこへ送られますか。</summary><p>業務のデータは、PlugBits のサーバーを通らず、kintone からご自分の鍵で AI の会社へ直接送ります(置いた添付も同じで、設定で「送らない」に切れます)。ライセンスの確認のために、kintone のドメイン名と製品名だけを PlugBits のサーバーに送ります。</p></details>
+<details><summary>データは、どこへ送られますか。</summary><p>AI への送り方は 2 つあり、設定でお選びいただけます。</p><ul class="dd-ways"><li><b>こちらでご用意した AI をお使いの時(最初はこちらです)</b>頼んだ文・読んだレコード・置いた添付は、PlugBits のサーバーを通って、AI の会社(Anthropic)に送られます。PlugBits のサーバーは通すだけで、中身は残しません。残るのは、ドメイン名・日時・使った量の 3 つだけです。</li><li><b>ご自分の鍵をお使いの時</b>PlugBits のサーバーは通りません。kintone から AI の会社へ、そのまま送られます。</li></ul><p>こちらでご用意した AI では、送られた中身が AI の学習に使われる事はありません。<br>添付を AI に送りたくない時は、設定で「送らない」にしていただけます。</p><p>ライセンスの確認のために、kintone のドメイン名と製品名だけを PlugBits のサーバーに送ります。</p></details>
 <details><summary>誰が出していますか。</summary><p>PlugBits です。kintone のプラグインを作って出しています(お問い合わせ: support@plugbits.app)。</p></details>
 </div></div></section>
 
 <!--F10-SLOT-TOP-->
 <!--F10-BEGIN-->
 <!-- 置き場の切替(1 行): node scripts/first10-place.mjs top|bottom   (top=申し込み欄を値段の前に置く+買うパネルと meta の値段を隠す / bottom=最後の買うパネルの前に置く+値段を出す) -->
-<section class="f10-sec apply-sec" id="first10"><div class="wrap"><div class="f10"><p class="eyebrow">申し込み</p><h2>最初の 10 社に、無料でお渡しします</h2><p class="f10-lead">期限はありません。下の 4 つ(最後は任意)をお送りください。</p><div class="f10-grid">
+<section class="f10-sec apply-sec" id="first10"><div class="wrap"><div class="f10"><p class="eyebrow">申し込み</p><h2>最初の 10 社に、無料でお渡しします</h2><p class="f10-lead">期限はありません。下の 4 つ(最後は任意)をお送りください。</p><div class="f10-ai"><p>AI の鍵のご用意は要りません。最初の 3 か月は、AI もこちらでご用意しますので、入れたその日からお使いいただけます。</p><ul><li>こちらでご用意する AI には、1 社ごとに月の上限があります。たくさんお使いいただいた月は、上限にあたってしまう事があります。翌月にはまたお使いいただけます。</li><li>ご自分の AI の鍵(Anthropic か OpenAI)をお持ちでしたら、設定に入れていただくと、回数を気にせずお使いいただけます。3 か月の後も、そのまま続けてお使いいただけます。</li></ul></div><div class="f10-grid">
 <form class="f10-form" id="f10-form" novalidate data-api="https://first10.plugbits.app/apply">
   <label class="f10-hp" aria-hidden="true">この欄は空のままにしてください<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
   <div class="f10-field"><label for="f10-co">会社名</label><input id="f10-co" name="company" type="text" autocomplete="organization" placeholder="株式会社 ○○" maxlength="100"></div>
@@ -118,8 +118,7 @@
 <ol class="f10-asks"><li><b>1</b><span>使った回数(数だけ)を見せてください</span></li><li><b>2</b><span>1 か月ほど後に、30 分ほど話を聞かせてください</span></li></ol>
 <details><summary>くわしく</summary><p>1: 送られるのは数だけです(動かした回数・スキルの本数・使った人数)。スキルの中身、レコード、頼んだ文、添付、お名前は送られません。設定でいつでも切れます。<br>2: オンラインで構いません。</p></details>
 <h3 style="margin-top:26px">使える条件</h3>
-<ul class="f10-conds"><li>kintone のスタンダードコース以上</li><li>kintone の管理者の方が入れられる事</li><li>AI の鍵(Anthropic か OpenAI)をご自分で用意できる事</li></ul>
-<details><summary>くわしく</summary><p>スタンダードコース以上は、プラグインが使えるコースです。AI の料金は別にかかります。</p></details></div>
+<ul class="f10-conds"><li>kintone のスタンダードコース以上(プラグインが使えるコース)をお使いの事。</li><li>kintone の管理者の方に入れていただける事。</li></ul></div>
 </div></div></div></section>
 <script>
 (function(){
