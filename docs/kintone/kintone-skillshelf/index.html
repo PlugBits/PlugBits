@@ -25,7 +25,7 @@
     <h1><span class="l"><span class="ph">あの人が休んでも、</span><span class="ph">辞めても、</span></span><span class="l"><span class="ph">やり方は kintone&nbsp;</span><span class="ph">に残ります。</span></span><span class="l"><span class="ph">残ったやり方は、</span><span class="ph">誰でもそのまま使えます。</span></span></h1>
     <p class="lead">スキルは、仕事のやり方を日本語で書いた手順書です。選んで押すと AI がその手順で動き、人が「入れる」を押した時だけ、kintone のレコードに登録されます。</p>
     <a class="btn" href="#first10">最初の 10 社に申し込む</a>
-    <p class="note">最初の 10 社は無料・期限なし<br>パソコンの kintone(スタンダード以上)と、AI の会社の利用の鍵(API キー)が要ります</p>
+    <p class="note">最初の 10 社は無料・期限なし<br>パソコンの kintone(スタンダード以上)で使えます。AI の鍵のご用意は要りません</p>
   </div>
   <div class="lap"><div class="lap-in"><div class="lid"><img src="media/v4-hero.png" width="1200" height="750" alt="kintone の画面。左のスキルの一覧に 4 本が並び、「2 つの書類を比べる」を選んだところ。右に見積書と納品書のファイルを置く欄"></div><div class="base"></div></div>
     <div class="front"><b>手順(実物の文)</b><div class="sk"><p>3. 明細を品目で照らす — 品番があれば品番、無ければ品名を鍵に、表記のゆれを揃えて照らす</p>
@@ -81,19 +81,20 @@
 
 <section id="safe"><div class="wrap"><div class="ctr sec-h"><h2>データの扱い</h2></div>
 <div class="dd"><div class="dd-wide"><h3>データの行き先</h3><p>AI への送り方は 2 つあり、設定でお選びいただけます。</p><ul class="dd-ways"><li><b>こちらでご用意した AI をお使いの時(最初はこちらです)</b>頼んだ文・読んだレコード・置いた添付は、PlugBits のサーバーを通って、AI の会社(Anthropic)に送られます。PlugBits のサーバーは通すだけで、中身は残しません。残るのは、ドメイン名・日時・使った量の 3 つだけです。</li><li><b>ご自分の鍵をお使いの時</b>PlugBits のサーバーは通りません。kintone から AI の会社へ、そのまま送られます。</li></ul><p>こちらでご用意した AI では、送られた中身が AI の学習に使われる事はありません。<br>添付を AI に送りたくない時は、設定で「送らない」にしていただけます。</p></div>
-<div><h3>PlugBits に送る物</h3><p>ライセンスの確認のために、kintone のドメイン名と製品名だけを PlugBits のサーバーに送ります。</p></div>
+<div><h3>PlugBits に送る物</h3><p>ライセンスの確認のために、kintone のドメイン名と製品名を PlugBits のサーバーに送ります。</p></div>
 <div><h3>数えるのは、道具</h3><p>数える・照らす・番号を付ける、は AI ではなく道具がやります。同じ入力なら同じ答えです。</p></div></div></div></section>
 
 <section class="band"><div class="wrap cost"><h2>AI の料金の目安</h2>
-<p class="big">AI の料金は、ご自分の鍵で実費です。</p>
+<p class="big">最初の 3 か月は、AI もこちらでご用意します。</p>
+<p class="big">ご自分の鍵をお使いの時は、AI の料金は実費です。</p>
 <p class="big">動かす 1 回は、数円〜20 円ほどです。</p>
 <p class="big">スキルを作る 1 回も、同じくらいです。</p></div>
 <div class="wrap"><p class="cost-note">開発の小さな例で測った値で、書類の大きさと為替で変わります。</p></div></section>
 
 <section id="faq"><div class="wrap"><div class="ctr sec-h"><h2>よくある質問</h2></div>
 <div class="faq">
-<details open><summary>AI の鍵は、どう用意しますか。</summary><ol class="steps3"><li><b>作る</b>Anthropic か OpenAI の管理画面にログインし、API キーの画面で新しいキーを作って、コピーします。</li><li><b>料金</b>AI の料金は、AI Skill Shelf とは別に、その鍵の持ち主(AI の会社)にかかります。</li><li><b>入れる</b>プラグインの設定の「AI の呼び先」で Claude か OpenAI を選び、鍵の欄に貼って「保存」します。</li></ol></details>
-<details><summary>データは、どこへ送られますか。</summary><p>AI への送り方は 2 つあり、設定でお選びいただけます。</p><ul class="dd-ways"><li><b>こちらでご用意した AI をお使いの時(最初はこちらです)</b>頼んだ文・読んだレコード・置いた添付は、PlugBits のサーバーを通って、AI の会社(Anthropic)に送られます。PlugBits のサーバーは通すだけで、中身は残しません。残るのは、ドメイン名・日時・使った量の 3 つだけです。</li><li><b>ご自分の鍵をお使いの時</b>PlugBits のサーバーは通りません。kintone から AI の会社へ、そのまま送られます。</li></ul><p>こちらでご用意した AI では、送られた中身が AI の学習に使われる事はありません。<br>添付を AI に送りたくない時は、設定で「送らない」にしていただけます。</p><p>ライセンスの確認のために、kintone のドメイン名と製品名だけを PlugBits のサーバーに送ります。</p></details>
+<details><summary>ご自分の AI の鍵は、どう用意しますか。</summary><ol class="steps3"><li><b>作る</b>Anthropic か OpenAI の管理画面にログインし、API キーの画面で新しいキーを作って、コピーします。</li><li><b>料金</b>AI の料金は、AI Skill Shelf とは別に、その鍵の持ち主(AI の会社)にかかります。</li><li><b>入れる</b>プラグインの設定の「AI の呼び先」で Claude か OpenAI を選び、鍵の欄に貼って「保存」します。</li></ol></details>
+<details><summary>データは、どこへ送られますか。</summary><p>AI への送り方は 2 つあり、設定でお選びいただけます。</p><ul class="dd-ways"><li><b>こちらでご用意した AI をお使いの時(最初はこちらです)</b>頼んだ文・読んだレコード・置いた添付は、PlugBits のサーバーを通って、AI の会社(Anthropic)に送られます。PlugBits のサーバーは通すだけで、中身は残しません。残るのは、ドメイン名・日時・使った量の 3 つだけです。</li><li><b>ご自分の鍵をお使いの時</b>PlugBits のサーバーは通りません。kintone から AI の会社へ、そのまま送られます。</li></ul><p>こちらでご用意した AI では、送られた中身が AI の学習に使われる事はありません。<br>添付を AI に送りたくない時は、設定で「送らない」にしていただけます。</p><p>ライセンスの確認のために、kintone のドメイン名と製品名を PlugBits のサーバーに送ります。</p></details>
 <details><summary>誰が出していますか。</summary><p>PlugBits です。kintone のプラグインを作って出しています(お問い合わせ: support@plugbits.app)。</p></details>
 </div></div></section>
 
