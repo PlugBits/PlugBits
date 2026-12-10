@@ -1,7 +1,7 @@
 // 使い方: node scripts/first10-place.mjs top|bottom
 // 最初の10社の申し込み欄の置き場を切り替える。
-//   top    = 動画の後ろ + 値段・試用の表記を隠す(買うパネル 2 つ + meta description + og:description + 一覧ページの Skill Shelf の行ごと・meta の本数 5/6)
-//   bottom = データの扱いの後ろ + 値段・試用の表記は元のまま
+//   top    = 申し込み欄を前に(データの扱いの後ろ) + 値段・試用の表記を隠す(買うパネル 2 つ + meta description + og:description + 一覧ページの Skill Shelf の行ごと・meta の本数 5/6)
+//   bottom = 最後の買うパネルの前 + 値段・試用の表記は元のまま
 import fs from 'node:fs';
 const mode = process.argv[2];
 if (!['top', 'bottom'].includes(mode)) { console.error('usage: first10-place.mjs top|bottom'); process.exit(1); }
@@ -18,12 +18,11 @@ html = html.replace(slot, slot + '\n' + block.trimEnd());
 html = html.replace(/<div class="buy-panel"( style="display:none" data-f10-hidden)?>/g,
   mode === 'top' ? '<div class="buy-panel" style="display:none" data-f10-hidden>' : '<div class="buy-panel">');
 const D = 'name="description"', O = 'property="og:description"';
-const base = '請求書を置くと、kintone に入ります。';
-const tail = (full) => '人が「入れる」を押した時だけ、kintone に入ります。';
 const price = '買い切り 税込 ¥7,200(kintone のドメインごと)。14 日間、無料で試せます。';
-const descPrice = base + 'PDF や Excel を置いて、ボタンを 1 つ。AI が読んで、入れる内容を 1 枚にまとめます。' + tail() + price;
-const descFree = base + 'PDF や Excel を置いて、ボタンを 1 つ。AI が読んで、入れる内容を 1 枚にまとめます。' + tail();
-const ogPrice = base + tail() + price, ogFree = base + tail();
+const descFree = 'あの人が休んでも、辞めても、やり方は kintone に残ります。残ったやり方は、誰でもそのまま使えます。AI が案を作り、人が「入れる」を押した時だけ、kintone に入ります。';
+const descPrice = descFree + price;
+const ogFree = 'あの人が休んでも、辞めても、やり方は kintone に残ります。AI が案を作り、人が「入れる」を押した時だけ、kintone に入ります。';
+const ogPrice = ogFree + price;
 const meta = (attr, val) => `<meta ${attr} content="${val}">`;
 for (const [attr, a, b] of [[D, descPrice, descFree], [O, ogPrice, ogFree]]) {
   const from = meta(attr, mode === 'top' ? a : b), to = meta(attr, mode === 'top' ? b : a);
