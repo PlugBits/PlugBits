@@ -862,6 +862,9 @@ try {
   copy('assets');
   ['style.css', 'terms.html', 'install2.html', 'robots.txt', 'sitemap-base.xml', '404.html'].forEach(copy);
 
+  // AI Skill Shelf のひな型の棚: templates.json から docs/kintone/kintone-skillshelf/templates/index.html を作ってから写す(2026-12-11)
+  require('./skillshelf-templates').build(ROOT);
+
   // docs/ → dist/ マージ（launcher 等）
   const docsDir = path.join(ROOT, 'docs');
   if (fs.existsSync(docsDir)) {

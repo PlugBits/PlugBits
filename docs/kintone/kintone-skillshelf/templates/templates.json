@@ -1,0 +1,32 @@
+{
+  "tagAxes": [
+    { "key": "work", "label": "業務" },
+    { "key": "action", "label": "動き" },
+    { "key": "need", "label": "要る物" }
+  ],
+  "easyTag": "書類だけで試せる",
+  "templates": [
+    { "id": "compare-docs", "name": "2つの書類を比べる", "added": "2026-12-11",
+      "job": "見積書と納品書のように、対になる 2 つの書類を読みます。数量・単価・金額の食い違いを表にします。",
+      "tags": { "work": "書類の点検", "action": "読むだけ", "need": "書類だけで試せる" },
+      "needs": ["書類 2 つ(PDF か Excel)"],
+      "file": "files/compare-docs.md", "fileName": "2つの書類を比べる.md",
+      "samples": [ { "file": "files/sample-quote-Q-7001.xlsx", "name": "見積書_Q-7001.xlsx" }, { "file": "files/sample-delivery-N-9001.xlsx", "name": "納品書_N-9001.xlsx" } ] },
+    { "id": "invoice-entry", "name": "請求書の登録", "added": "2026-12-11",
+      "job": "届いた請求書を読んで、請求書のアプリに 1 件入れる案を出します。同じ番号がもう入っていれば止めます。",
+      "tags": { "work": "経理", "action": "入れる", "need": "アプリが要る" },
+      "needs": ["請求書を入れるアプリ(番号・請求元・合計の欄)", "請求書(PDF か Excel)"],
+      "file": "files/invoice-entry.md", "fileName": "請求書の登録.md",
+      "samples": [ { "file": "files/sample-invoice-INV-T-5001.xlsx", "name": "請求書_INV-T-5001.xlsx" } ] },
+    { "id": "missing-in-master", "name": "マスターに無い物を出す", "added": "2026-12-11",
+      "job": "実績や発注に書いたコードのうち、マスターに登録されていない物を一覧にします。",
+      "tags": { "work": "マスター管理", "action": "読むだけ", "need": "アプリが要る" },
+      "needs": ["マスターのアプリ", "コードを書いて使うアプリ(実績・発注など)"],
+      "file": "files/missing-in-master.md", "fileName": "マスターに無い物を出す.md", "samples": [] },
+    { "id": "relookup", "name": "ルックアップを取り直す", "added": "2026-12-11",
+      "job": "マスターを直した後に、ルックアップで写した値を、全部のレコードでそろえ直す案を出します。",
+      "tags": { "work": "マスター管理", "action": "入れる", "need": "アプリが要る" },
+      "needs": ["ルックアップの欄があるアプリ"],
+      "file": "files/relookup.md", "fileName": "ルックアップを取り直す.md", "samples": [] }
+  ]
+}
