@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>はじめての入れ方 | AI Skill Shelf for kintone | PlugBits</title>
+<meta name="description" content="AI Skill Shelf をはじめて入れる方へ。プラグインを入れる・設定する・最初の 1 本(2つの書類を比べる)を動かすまでを、画面つきで 6 分ほどで。">
+<link rel="canonical" href="https://plugbits.app/kintone/kintone-skillshelf/start/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="はじめての入れ方 | AI Skill Shelf for kintone">
+<meta property="og:description" content="AI Skill Shelf をはじめて入れる方へ。プラグインを入れる・設定する・最初の 1 本(2つの書類を比べる)を動かすまでを、画面つきで 6 分ほどで。">
+<meta property="og:image" content="https://plugbits.app/kintone/og-kintone.png">
+<meta property="og:url" content="https://plugbits.app/kintone/kintone-skillshelf/start/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "86511d1154774394986239de33d21882"}'></script><!-- End Cloudflare Web Analytics -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<style>
+:root{--bg:#f6f8fb;--panel:#fff;--line:#e4e9f0;--text:#101828;--muted:#5c6b84;--accent:#2f6fed;--soft:#eaf1ff;--max:860px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Inter","Noto Sans JP",system-ui,-apple-system,"Hiragino Sans",Meiryo,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{width:min(calc(100% - 32px),var(--max));margin:0 auto}
+.nav{display:flex;justify-content:space-between;align-items:center;height:60px;font-size:14px}
+.brand{font-weight:700;color:var(--text);text-decoration:none}.brand small{color:var(--muted);font-weight:600;margin-left:4px}
+.nav a.to{color:var(--muted);text-decoration:none}
+.crumb{font-size:13px;color:var(--muted);margin:0}.crumb a{color:var(--muted)}
+h1{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.02em;font-weight:800;margin:14px 0 8px;line-height:1.25}
+.lead{font-size:16px;color:#344054;margin:0 0 20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:0 0 20px}
+.card h2{font-size:17px;margin:0 0 6px}
+.card ul{margin:0;padding-left:1.2em}.card li{margin:2px 0}
+.card p{margin:8px 0 0;color:#344054}
+.sec{margin:34px 0 0}
+.sec h2{font-size:clamp(21px,2.6vw,26px);font-weight:800;letter-spacing:-.01em;margin:0 0 4px;line-height:1.4}
+.sec h2 .n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-size:16px;margin-right:10px;vertical-align:2px}
+.sec .time{font-size:13px;color:var(--muted);margin:0 0 12px}
+.sec h3{font-size:17px;margin:22px 0 4px}
+.sec p{margin:0 0 12px}
+.sec ol{margin:0 0 12px;padding-left:1.4em}.sec ol li{margin:0 0 10px}
+.sec ul{margin:0 0 12px;padding-left:1.2em}.sec ul li{margin:0 0 6px}
+.sec b{font-weight:700}
+.sec .sub{color:var(--muted);font-size:14px}
+.sec ol p{margin:6px 0 0}
+.ok{background:#ecf8ef;border:1px solid #cdebd5;color:#1e5b2c;border-radius:12px;padding:9px 14px;margin:0 0 12px}
+.look{background:#fff8e6;border:1px solid #f3dcae;color:#6b4a00;border-radius:12px;padding:9px 14px;margin:0 0 12px}
+figure{margin:12px 0 18px}
+figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.btn{display:inline-flex;align-items:center;height:38px;padding:0 16px;border-radius:999px;font-weight:700;font-size:14px;background:var(--accent);color:#fff;text-decoration:none}
+.stuck dt{font-weight:700;margin:16px 0 2px}
+.stuck dd{margin:0 0 4px;color:#344054}
+.links{margin:36px 0 18px;padding:16px 20px;border-radius:16px;background:var(--soft);display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:15px}
+.links p{margin:0}
+footer{font-size:12px;color:var(--muted);padding:0 0 32px}
+@media(max-width:640px){.card{padding:16px}.sec h2 .n{width:26px;height:26px;font-size:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="nav"><a class="brand" href="../">AI Skill Shelf <small>for kintone</small></a><a class="to" href="../">製品ページ</a></header>
+<p class="crumb"><a href="../">AI Skill Shelf</a> › はじめての入れ方</p>
+<h1>はじめての入れ方</h1>
+<p class="lead">プラグインを入れて、最初の 1 本が動くまで、6 分ほどです。</p>
+
+<div class="card">
+<h2>用意する物</h2>
+<ul>
+<li>プラグインの zip(メールでお送りした物)</li>
+<li>ライセンスキー(同じメールに書いてあります)</li>
+<li>kintone の管理者の権限</li>
+</ul>
+<p>AI の鍵は要りません。</p>
+</div>
+
+<section class="sec" id="install">
+<h2><span class="n">1</span>プラグインを入れる</h2>
+<p class="time">2 分</p>
+<ol>
+<li>kintone のシステム管理 →「プラグイン」→「読み込む」で、zip を入れます。</li>
+<li>新しい空のアプリを 1 つ作ります。名前は「スキル棚」などで構いません。</li>
+<li>そのアプリの設定 →「プラグイン」で、AI Skill Shelf を足します。</li>
+</ol>
+</section>
+
+<section class="sec" id="settings">
+<h2><span class="n">2</span>設定する</h2>
+<p class="time">1 分</p>
+<p>足した AI Skill Shelf の設定を開きます。</p>
+
+<h3>ライセンスキーを入れる</h3>
+<ol>
+<li>一番下の「ライセンスキー(購入・試用で届いた物)」に、メールのキーを貼ります。</li>
+<li>貼ったら、欄の外をクリックします。</li>
+</ol>
+<p>1 秒ほどで、上の「AI の使い方」の下の行が「今月 ○% 使用・2027 年 ○ 月 ○ 日まで」に変わります。</p>
+<p class="ok">変われば、AI が使える状態です。</p>
+<figure><img src="media/1-license-key.png" width="1366" height="768" alt="AI Skill Shelf の設定の一番下。「ライセンス」の「ライセンスキー(購入・試用で届いた物)」の欄にキーが入っている。キーは黒丸で伏せてある" loading="lazy"><figcaption>設定の一番下。キーは伏せてあります。</figcaption></figure>
+<p class="sub">「AI の使い方」は、初めから「こちらで用意した AI」が選ばれています。変えなくて大丈夫です。</p>
+
+<h3>置き場を作る</h3>
+<ol>
+<li>「このアプリを置き場にする」を押します。8 秒ほどかかります。押したら画面を閉じないでください。</li>
+<li>「できました(アプリ #○○○)。下の「保存」を押すと設定に入ります。」と出ます。</li>
+<li>一番下の「保存」を押します。</li>
+</ol>
+<figure><img src="media/2-place.png" width="1366" height="768" alt="設定の「スキルを置くアプリ」。置き場のアプリの番号が入り、「このアプリを置き場にする」を押した後に「できました」と出ている" loading="lazy"><figcaption>押した後。置き場のアプリの番号が自動で入ります。</figcaption></figure>
+
+<h3>アプリを更新する</h3>
+<ol>
+<li>アプリの設定の右上の「アプリを更新」を押します。</li>
+<li>確かめの窓が出るので、もう一度「アプリを更新」を押します。</li>
+</ol>
+<p>9 秒ほどで、アプリの一覧に戻ります。</p>
+<figure><img src="media/3-update-app.png" width="1366" height="768" alt="kintone のアプリの設定。「反映前の変更があります」と出て、確かめの窓「アプリを更新」が開いている" loading="lazy"><figcaption>確かめの窓。ここでもう一度「アプリを更新」を押します。</figcaption></figure>
+</section>
+
+<section class="sec" id="first">
+<h2><span class="n">3</span>最初の 1 本を動かす</h2>
+<p class="time">3 分</p>
+<p>アプリが無くても試せる「2つの書類を比べる」から始めます。</p>
+<p>戻った一覧「スキル」の左に、「+ 新しいスキル」と「ひな型を入れる」があります。</p>
+<figure><img src="media/4-list.png" width="1366" height="768" alt="一覧「スキル」。左に「+ 新しいスキル」と「ひな型を入れる」、見本のスキルが 1 本。右上に「今月 14% 使用」" loading="lazy"><figcaption>一覧「スキル」。右上に、今月の使った分が出ます。</figcaption></figure>
+
+<ol>
+<li><a href="../templates/">ひな型の棚</a>から、「2つの書類を比べる」のひな型(.md)と、見本の書類 2 つ(見積書_Q-7001.xlsx・納品書_N-9001.xlsx)をダウンロードします。</li>
+<li>一覧「スキル」を開き、「ひな型を入れる」を押します。</li>
+<li>ダウンロードした .md を、「ひな型をここにドラッグ」の枠に入れます。1〜2 秒で「この会社に合わせたスキル案」が出ます。「ひな型のまま使えます」と出れば、そのままで大丈夫です。</li>
+<li>「保存」を押し、窓「このスキルを保存します」で「保存する」を押します。</li>
+<li>左の一覧から「2つの書類を比べる」を選びます。</li>
+<li>「元の書類」の欄に見積書、「比べる書類」の欄に納品書を入れて、「実行する」を押します。</li>
+</ol>
+<figure><img src="media/5-import.png" width="1366" height="768" alt="「ひな型を入れる」の画面。「ひな型をここにドラッグ または クリックして選ぶ」の枠がある" loading="lazy"><figcaption>「ひな型を入れる」の画面。</figcaption></figure>
+
+<p>30 秒ほどで、2 つの書類の食い違いが表で出ます。</p>
+<p class="ok">見本の書類では「合った 2 行・食い違い 5 品目」と、合計の差 2,400(元 33,000・比べる側 30,600)が出れば、正しく動いています。</p>
+<p class="sub">数字の書き方(2,400 と 2400 など)や、表の並びは、回によって少し変わります。品目 5 つと合計の差が合っていれば同じです。</p>
+<figure><img src="media/6-result.png" width="1366" height="1000" alt="「2つの書類を比べる」の結果。1 行のまとめと、片方にしか無い品目・数量や金額が違う品目の表、合計の行" loading="lazy"><figcaption>結果。この画面のあとに、読めなかった所の 1 行と、料金の 1 行が出ます。</figcaption></figure>
+</section>
+
+<section class="sec" id="own">
+<h2><span class="n">4</span>自分のアプリで動かす</h2>
+<p>残りの 3 本は、あなたの kintone のアプリに合わせて入ります。</p>
+<ul>
+<li><b>請求書の登録</b>: 請求書を 1 件ずつ入れるアプリ(請求書番号・請求元・合計金額の欄)が要ります。</li>
+<li><b>マスターに無い物を出す</b>: マスターのアプリと、そのコードを書いて使うアプリの 2 つが要ります。</li>
+<li><b>ルックアップを取り直す</b>: ルックアップの欄があるアプリが要ります。</li>
+</ul>
+<p>請求書の登録とマスターに無い物を出すは、入れる時に、AI が「ひな型のこの欄は、この kintone のこの欄」と当てた表を出します(30 秒ほど)。表の見出しは「ひな型では」「種類」「この kintone では」です。</p>
+<p class="look">当たったアプリと欄は、必ず目で見てください。違っていたら「変える」で選び直せます。</p>
+<p>ルックアップを取り直すは、使う時に「取り直すアプリ」と「ルックアップの欄」を書きます。アプリを読む許しを聞かれたら、「○○ を足して続ける」を押して進めます。</p>
+<p>レコードを入れるスキルは、「内容を確認する」を押したあとの確認の窓で、「1 件入れる」などを押すまで、何も書き込みません。</p>
+</section>
+
+<section class="sec" id="stuck">
+<h2>こう出た時</h2>
+<dl class="stuck">
+<dt>「こちらでご用意した AI は、まだ準備が済んでいないか、このライセンスでは使えません。」</dt>
+<dd>こちらの準備が、まだ届いていません。「使えるようになりました」の連絡をお待ちください。連絡の後も出る時は、数分おいて、もう一度試してください。続く時はご連絡ください。</dd>
+<dt>一覧に「まだ使える状態になっていません。」</dt>
+<dd>「アプリを更新」がまだです。2 の「アプリを更新する」をもう一度。</dd>
+<dt>「今月は、こちらでご用意した AI の分をお使い切りいただきました。」</dt>
+<dd>こちらで用意した AI には、1 社ごとに月の上限があります。来月 1 日からまた使えます。急ぐ時はご連絡ください。</dd>
+<dt>「AI をこちらでご用意する期間(3 か月)が終わりました。」</dt>
+<dd>続けて使いたい時は、ご連絡ください。</dd>
+</dl>
+<p>止まったら、止まった画面をそのまま送ってください。そこが、こちらが直す所です。</p>
+</section>
+
+<section class="sec" id="data">
+<h2>データの扱い</h2>
+<p>頼んだ文・読んだレコード・添付は、中継のサーバーを通って AI の会社に送られます。中継のサーバーは中身を残しません。</p>
+<p>添付を送りたくない時は、設定の「添付を AI に送る」を「送らない」にできます。そのあいだ、書類を読むスキル(2つの書類を比べる など)は、書類を読めません。</p>
+</section>
+
+<div class="links"><p><a href="../templates/">ひな型の棚</a></p><p><a href="../">製品ページ</a></p></div>
+<footer>AI Skill Shelf for kintone</footer>
+</div>
+</body>
+</html>

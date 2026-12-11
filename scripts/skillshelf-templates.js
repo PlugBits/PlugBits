@@ -137,7 +137,7 @@ ${list.map(card).join('\n')}
 </div>
 </div>
 <div class="cta"><p>まだ AI Skill Shelf をお持ちでない方へ。最初の 10 社を募集しています。</p><a class="btn" href="../#first10">申し込む</a></div>
-<footer>ひな型は無料です。使うには AI Skill Shelf が要ります。</footer>
+<footer>ひな型は無料です。使うには AI Skill Shelf が要ります。入れ方は<a href="../start/">はじめての入れ方</a>へ。</footer>
 </div>
 <script>
 (function(){
