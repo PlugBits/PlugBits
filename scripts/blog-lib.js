@@ -385,9 +385,10 @@ function frontmatterToPost(data, bodyRawText, contentHtmlRaw, opts) {
     card_summary: data.description,
     content_html: contentHtmlRaw,
     og_image: resolveOgImage(data.og_image, data.slug, !!o.ogAssetExists, o.defaultOgImage),
-    tool_url: null,
-    tool_name: null,
-    cta_intro: null,
+    // posts.json から md に移した記事は、元の案内枠(tool_url/tool_name/cta_intro)を frontmatter で引き継ぐ(2026-12-15)
+    tool_url: data.tool_url || null,
+    tool_name: data.tool_name || null,
+    cta_intro: data.cta_intro || null,
   };
 }
 
