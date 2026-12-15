@@ -50,7 +50,8 @@
       </p>
       <ul>
         <li><strong>kintone environment</strong> (*.kintone.com, *.cybozu.com, *.kintone-dev.com) — to retrieve app metadata and records required for extension features.</li>
-        <li><strong>api.plugbits.app</strong> — to verify the Pro license key entered by the user. Only the license key is transmitted; no kintone data or browsing history is sent.</li>
+        <li><strong>api.plugbits.app</strong> — to verify the Pro license key entered by the user, and to start a free trial when the user requests one. For verification, only the license key is sent. To start a trial, the email address entered by the user is sent. No kintone data or browsing history is sent.</li>
+        <li><strong>plugbits.app/launcher/bye/ and Google Forms</strong> — the extension does not send data to these; it only opens the pages. When the extension is uninstalled, Chrome opens https://plugbits.app/launcher/bye/ (the extension version and display language are included in the URL). If the user clicks the survey link, the survey form (Google Forms) opens in a new tab with the extension version and display language filled in. No answers are sent unless the user submits the form.</li>
       </ul>
       <p>
         No kintone record data is sent to external servers.
@@ -64,6 +65,12 @@
       </p>
       <p>
         When a Pro license key is entered, it is transmitted to <code>api.plugbits.app</code> solely to verify license validity. The server returns the associated email address and expiry date, which are stored locally in Chrome storage to display account information within the extension. This data is not shared with third parties.
+      </p>
+      <p>
+        When the user starts a free trial, the email address they enter is sent to <code>api.plugbits.app</code> to issue a trial license key. The email address is stored on our licensing server (Cloudflare) to prevent duplicate trials, and a confirmation email is sent through our email provider (Brevo). If the confirmation link is not opened within 48 hours, the trial stops. The sender's IP address is used only for temporary rate limiting and is discarded within an hour. This data is not sold or used for advertising.
+      </p>
+      <p>
+        If you would like your email address deleted, please contact <a href="mailto:support@plugbits.app">support@plugbits.app</a>.
       </p>
       <p>The extension does not collect:</p>
       <ul>
@@ -149,7 +156,8 @@
       </p>
       <ul>
         <li><strong>kintone 環境</strong>（*.kintone.com、*.cybozu.com、*.kintone-dev.com）— 機能提供に必要なアプリ情報・レコードの取得のため。</li>
-        <li><strong>api.plugbits.app</strong> — ユーザーが入力した Pro ライセンスキーの認証のため。送信されるのはライセンスキーのみで、kintone のデータや閲覧履歴は送信されません。</li>
+        <li><strong>api.plugbits.app</strong> — ユーザーが入力した Pro ライセンスキーの認証と、ユーザーが申し込んだ時の無料試用の開始のため。認証で送るのはライセンスキーだけ、試用の開始で送るのはユーザーが入力したメールアドレスだけです。kintone のデータや閲覧履歴は送信されません。</li>
+        <li><strong>plugbits.app/launcher/bye/ と Google フォーム</strong> — 本拡張がデータを送るのではなく、ページを開くだけです。本拡張を削除した時に、Chrome が https://plugbits.app/launcher/bye/ を開きます（URL に拡張の版と表示言語が入ります）。アンケートの案内を押した場合は、アンケートのフォーム（Google フォーム）が新しいタブで開きます（版と表示言語が入った状態）。フォームを送信しない限り、回答は送られません。</li>
       </ul>
       <p>
         kintone のレコードデータが外部サーバーに送信されることはありません。
@@ -163,6 +171,12 @@
       </p>
       <p>
         Pro ライセンスキーが入力された場合、ライセンスの有効性確認のみを目的として <code>api.plugbits.app</code> へ送信されます。サーバーから返却されるメールアドレスと有効期限は、拡張機能内のアカウント表示のためにローカルの Chrome ストレージに保存されます。これらの情報は第三者へ提供されません。
+      </p>
+      <p>
+        無料試用を申し込んだ場合、入力されたメールアドレスは試用のライセンスキーを発行するために <code>api.plugbits.app</code> へ送信されます。同じメールアドレスでの重複した試用を防ぐため、メールアドレスは当方のライセンス用サーバー（Cloudflare）に保存され、確認メールをメール配信の事業者（Brevo）から送ります。48時間以内に確認メールのリンクが開かれない場合、試用は停止します。送信元の IP アドレスは、短時間の回数制限にだけ使い、1時間以内に消えます。これらの情報を販売したり、広告に使ったりすることはありません。
+      </p>
+      <p>
+        削除を希望する場合は <a href="mailto:support@plugbits.app">support@plugbits.app</a> へご連絡ください。
       </p>
       <p>本拡張が収集しない情報:</p>
       <ul>
