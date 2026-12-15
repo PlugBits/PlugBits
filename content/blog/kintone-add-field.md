@@ -6,7 +6,7 @@ date: 2026-11-04
 theme: A
 keyword: kintone フィールド 追加
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

@@ -7,7 +7,7 @@ date: 2026-11-05
 theme: A
 keyword: "kintone process management conditions for actions"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: cc63b79ce2291aeb879a7e608bb8b03b8c8dd7e7
 translated_at: 2026-11-07T17:31:24-05:00

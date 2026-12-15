@@ -7,7 +7,7 @@ date: 2026-11-04
 theme: A
 keyword: "kintone portal vs space difference"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 19efc9bb66ce5a69acb5643e0be18d3bfd666da2
 translated_at: 2026-11-05T17:33:54-05:00

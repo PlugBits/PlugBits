@@ -6,7 +6,7 @@ date: 2026-10-31
 theme: A
 keyword: kintone 初期値 反映されない
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

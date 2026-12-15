@@ -7,7 +7,7 @@ date: 2026-11-04
 theme: A
 keyword: "kintone app access permissions"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 3eb03dbadedc74929afd0dc34d6955b0ea64bd99
 translated_at: 2026-11-05T17:31:48-05:00

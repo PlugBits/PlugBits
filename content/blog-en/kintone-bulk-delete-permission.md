@@ -7,7 +7,7 @@ date: 2026-11-03
 theme: A
 keyword: "kintone bulk delete records permissions"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 0867b8daa9af2684ec86dda0fafea5b59b7a699b
 translated_at: 2026-11-04T17:30:28-05:00

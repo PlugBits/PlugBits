@@ -7,7 +7,7 @@ date: 2026-11-06
 theme: A
 keyword: "kintone bulk download attachments"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 1681ee75150ee68a7c6bafb968f64eb0a39c9e14
 translated_at: 2026-11-07T17:31:39-05:00

@@ -6,7 +6,7 @@ date: 2026-11-12
 theme: A
 keyword: kintone 関連レコード 0件 絞り込み
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

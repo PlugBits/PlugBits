@@ -6,7 +6,7 @@ date: 2026-11-12
 theme: A
 keyword: kintone 計算式 文字列 抜き出し
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

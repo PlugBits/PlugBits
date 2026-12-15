@@ -6,7 +6,7 @@ date: 2026-11-13
 theme: B
 keyword: kintone 設備 導入 スケジュール
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

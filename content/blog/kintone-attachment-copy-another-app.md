@@ -6,7 +6,7 @@ date: 2026-11-12
 theme: A
 keyword: kintone 添付ファイル 別アプリ コピー
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

@@ -7,7 +7,7 @@ date: 2026-11-12
 theme: A
 keyword: "kintone copy attachment field to another app"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 447cd3e2d58e94448172a3b034e108a06e1ade3f
 translated_at: 2026-11-12T17:31:09-05:00

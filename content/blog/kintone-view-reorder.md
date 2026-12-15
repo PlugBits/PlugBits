@@ -6,7 +6,7 @@ date: 2026-11-09
 theme: A
 keyword: kintone ビュー 並び順 変更
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

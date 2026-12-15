@@ -6,7 +6,7 @@ date: 2026-10-30
 theme: A
 keyword: kintone excel 取り込みできない
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

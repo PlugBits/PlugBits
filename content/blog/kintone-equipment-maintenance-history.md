@@ -6,7 +6,7 @@ date: 2026-11-12
 theme: B
 keyword: kintone 設備 保全 履歴
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

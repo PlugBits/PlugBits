@@ -7,7 +7,7 @@ date: 2026-11-09
 theme: A
 keyword: "kintone reorder views in app settings"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: edddb8a84e67df17bd5022f96234f5b4b5509929
 translated_at: 2026-11-09T17:33:24-05:00

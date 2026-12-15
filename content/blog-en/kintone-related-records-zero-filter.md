@@ -7,7 +7,7 @@ date: 2026-11-12
 theme: A
 keyword: "kintone filter records with no related records"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: cb36e96b4d2bd37d6bbdaf4c879250d37f055cb2
 translated_at: 2026-11-12T17:32:41-05:00

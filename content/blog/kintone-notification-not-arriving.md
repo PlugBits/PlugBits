@@ -6,7 +6,7 @@ date: 2026-10-31
 theme: A
 keyword: kintone 通知 来ない
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

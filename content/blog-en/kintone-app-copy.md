@@ -7,7 +7,7 @@ date: 2026-10-29
 theme: A
 keyword: "kintone duplicate an app"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: f0d5796be59b67a92c0d2aa43e11c7beb1ff1666
 translated_at: 2026-10-31T18:30:44-04:00

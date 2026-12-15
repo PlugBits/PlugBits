@@ -7,7 +7,7 @@ date: 2026-11-13
 theme: A
 keyword: "kintone attachment field same file name"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: badde52be5cde5576d3497d0b8c63ad224cee267
 translated_at: 2026-11-13T17:30:52-05:00

@@ -6,7 +6,7 @@ date: 2026-10-31
 theme: A
 keyword: kintone 一覧 行の高さ 改行されない
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

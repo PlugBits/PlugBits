@@ -7,7 +7,7 @@ date: 2026-10-30
 theme: A
 keyword: "kintone sort list view by multiple fields"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 766f1406fdd824c749975424f610a4dd324498d7
 translated_at: 2026-11-01T17:32:55-05:00

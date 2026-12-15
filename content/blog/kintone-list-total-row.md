@@ -6,7 +6,7 @@ date: 2026-11-09
 theme: A
 keyword: kintone 一覧 合計 表示
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

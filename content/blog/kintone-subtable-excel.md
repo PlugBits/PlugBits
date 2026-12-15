@@ -6,7 +6,7 @@ date: 2026-10-21
 theme: A
 keyword: kintone サブテーブル excel データ 読み込みたい
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

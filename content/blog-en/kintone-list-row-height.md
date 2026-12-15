@@ -7,7 +7,7 @@ date: 2026-10-31
 theme: A
 keyword: "kintone list view row height"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 22657cea5b3f72b2abfdeedd01f5e14275e784cf
 translated_at: 2026-11-02T17:31:41-05:00

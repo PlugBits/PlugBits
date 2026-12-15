@@ -7,7 +7,7 @@ date: 2026-11-11
 theme: A
 keyword: "kintone related records OR condition"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 22644582c4a1386c86236afd9419c25c890efb59
 translated_at: 2026-11-11T17:33:07-05:00

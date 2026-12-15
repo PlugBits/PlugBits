@@ -7,7 +7,7 @@ date: 2026-11-11
 theme: A
 keyword: "kintone fix the number of rows in a table (subtable) field"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 555cb7b5f533e7951e9c499348b3b26b39db845f
 translated_at: 2026-11-11T17:33:27-05:00

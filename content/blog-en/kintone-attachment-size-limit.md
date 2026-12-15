@@ -7,7 +7,7 @@ date: 2026-11-10
 theme: A
 keyword: "kintone attachment file size limit"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: c77bde3d9faed5fce48f2d1f8753c6a8a92b2aff
 translated_at: 2026-11-10T17:31:15-05:00

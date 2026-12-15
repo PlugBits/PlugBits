@@ -7,7 +7,7 @@ date: 2026-11-02
 theme: B
 keyword: "kintone duplicate app does not copy records"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: d3e7458f63c35957ad7aa71e164ff804eaf38a80
 translated_at: 2026-11-03T17:31:15-05:00

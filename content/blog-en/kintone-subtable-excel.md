@@ -7,7 +7,7 @@ date: 2026-10-21
 theme: A
 keyword: "kintone paste Excel rows into a table (subtable)"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: ecc442d960bd90ecc30999554e42b862593fad85
 translated_at: 2026-11-15T17:31:26-05:00

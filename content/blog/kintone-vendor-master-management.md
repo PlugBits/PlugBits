@@ -6,7 +6,7 @@ date: 2026-11-09
 theme: B
 keyword: kintone 仕入先 管理
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

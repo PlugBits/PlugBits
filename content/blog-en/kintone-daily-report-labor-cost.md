@@ -7,7 +7,7 @@ date: 2026-11-03
 theme: B
 keyword: "kintone calculate labor cost from work hours"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: f4b924bcd201b4efa43fc28078a7fcea527ebae8
 translated_at: 2026-11-04T17:31:36-05:00

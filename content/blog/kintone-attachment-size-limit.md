@@ -6,7 +6,7 @@ date: 2026-11-10
 theme: A
 keyword: kintone 添付ファイル 容量 上限
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

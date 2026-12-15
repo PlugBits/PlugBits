@@ -7,7 +7,7 @@ date: 2026-11-13
 theme: A
 keyword: "kintone search box which fields are searched"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: e2a3d4d5c7a1579c9181f4e9b789a74f2696dd03
 translated_at: 2026-11-13T17:31:28-05:00

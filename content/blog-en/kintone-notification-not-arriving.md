@@ -7,7 +7,7 @@ date: 2026-10-31
 theme: A
 keyword: "kintone notification not arriving"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 59264f744c1f38fa7b1a560dea281fc094a4438f
 translated_at: 2026-11-02T17:32:06-05:00

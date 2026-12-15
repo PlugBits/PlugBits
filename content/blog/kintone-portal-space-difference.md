@@ -6,7 +6,7 @@ date: 2026-11-04
 theme: A
 keyword: kintone ポータル スペース 違い
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

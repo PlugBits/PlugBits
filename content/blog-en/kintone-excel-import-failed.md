@@ -7,7 +7,7 @@ date: 2026-10-30
 theme: A
 keyword: "kintone excel file won't import"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: e02c6464bc648704b3d5cdd2041a8b7803863ca8
 translated_at: 2026-11-01T17:30:53-05:00

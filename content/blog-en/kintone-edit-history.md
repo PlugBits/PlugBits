@@ -7,7 +7,7 @@ date: 2026-11-02
 theme: A
 keyword: "kintone record change history"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 79f136b1b4f389bd1a6567ce0c967e9bc0a0a788
 translated_at: 2026-11-03T17:31:34-05:00

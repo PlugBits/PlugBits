@@ -6,7 +6,7 @@ date: 2026-11-10
 theme: A
 keyword: kintone 計算式 エラー 原因
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

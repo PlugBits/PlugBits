@@ -6,7 +6,7 @@ date: 2026-11-05
 theme: A
 keyword: kintone 初期値 ログインユーザー
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

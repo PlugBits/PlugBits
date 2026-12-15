@@ -6,7 +6,7 @@ date: 2026-11-03
 theme: A
 keyword: kintone csv 取り込み 上書き 更新キー
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

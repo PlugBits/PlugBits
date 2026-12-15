@@ -6,7 +6,7 @@ date: 2026-11-03
 theme: B
 keyword: kintone 日報 集計 原価
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

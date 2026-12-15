@@ -7,7 +7,7 @@ date: 2026-11-09
 theme: A
 keyword: "kintone show total in list view"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: a4f162de3ebd5d9e8c792a43875f1c5794efbb10
 translated_at: 2026-11-09T17:32:00-05:00

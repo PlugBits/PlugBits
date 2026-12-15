@@ -6,7 +6,7 @@ date: 2026-11-06
 theme: A
 keyword: kintone 一覧 色分け 条件
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

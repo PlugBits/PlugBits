@@ -6,7 +6,7 @@ date: 2026-11-11
 theme: A
 keyword: kintone 関連レコード 条件 or
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

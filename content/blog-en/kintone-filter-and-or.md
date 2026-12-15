@@ -7,7 +7,7 @@ date: 2026-10-29
 theme: A
 keyword: "kintone filter and or conditions"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 94cd6b4c6273570cd4fd37f39ddce27773e48e50
 translated_at: 2026-10-31T18:31:25-04:00

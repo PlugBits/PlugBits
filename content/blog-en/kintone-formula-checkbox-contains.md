@@ -7,7 +7,7 @@ date: 2026-11-05
 theme: A
 keyword: "kintone CONTAINS function checkbox field"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 3067f8d97bc6572199622c9ff65017b1d2c67177
 translated_at: 2026-11-06T17:31:04-05:00

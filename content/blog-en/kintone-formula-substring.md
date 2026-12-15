@@ -7,7 +7,7 @@ date: 2026-11-12
 theme: A
 keyword: "kintone calculated field extract substring"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: ee7b96df6ab0a035033e715dc80fef3903ca2132
 translated_at: 2026-11-12T17:32:14-05:00

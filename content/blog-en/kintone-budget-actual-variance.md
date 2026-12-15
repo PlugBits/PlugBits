@@ -7,7 +7,7 @@ date: 2026-11-09
 theme: B
 keyword: "kintone budget vs actual variance tracking"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: f35e356f26746ae20bd4b018fb57914a7a46fb2e
 translated_at: 2026-11-09T17:31:10-05:00

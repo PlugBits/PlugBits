@@ -7,7 +7,7 @@ date: 2026-11-06
 theme: A
 keyword: "kintone change row color in list view based on condition"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 9367dbe8ec25717459f10ed464010152a675b768
 translated_at: 2026-11-07T17:32:16-05:00

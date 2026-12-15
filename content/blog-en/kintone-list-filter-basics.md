@@ -7,7 +7,7 @@ date: 2026-11-03
 theme: A
 keyword: "kintone filter records in list view"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 8f69151287f0fbae48bfc76db2f89533ca689e70
 translated_at: 2026-11-04T17:32:36-05:00

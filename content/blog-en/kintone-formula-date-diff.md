@@ -7,7 +7,7 @@ date: 2026-11-05
 theme: A
 keyword: "kintone calculate date difference formula"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 2a2d38d1b76d30c066df47e387e6948e620126a8
 translated_at: 2026-11-06T17:31:23-05:00

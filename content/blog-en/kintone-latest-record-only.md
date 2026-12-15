@@ -7,7 +7,7 @@ date: 2026-10-30
 theme: A
 keyword: "kintone show only the latest record per group in list view"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 92632af11ccc4cfc27da58d1c13cb2afdb5575e7
 translated_at: 2026-11-01T17:32:36-05:00

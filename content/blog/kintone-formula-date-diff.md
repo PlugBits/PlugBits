@@ -6,7 +6,7 @@ date: 2026-11-05
 theme: A
 keyword: kintone 計算式 日付
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

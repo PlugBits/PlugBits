@@ -7,7 +7,7 @@ date: 2026-10-27
 theme: A
 keyword: "kintone record updated by another user error"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: dbd575bf1211e50cb92a686013d3fc6fa48c69a5
 translated_at: 2026-10-29T18:31:38-04:00

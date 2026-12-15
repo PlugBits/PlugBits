@@ -7,7 +7,7 @@ date: 2026-11-03
 theme: A
 keyword: "kintone csv import update key"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 87e6a424054345ad30eaf580df8f4b85c262513a
 translated_at: 2026-11-04T17:30:59-05:00

@@ -7,7 +7,7 @@ date: 2026-11-09
 theme: A
 keyword: "kintone filter by blank field"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: caf841e9ec9e177745584d22b6f4bed04d0f9305
 translated_at: 2026-11-09T17:31:32-05:00

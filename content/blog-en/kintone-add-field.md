@@ -7,7 +7,7 @@ date: 2026-11-04
 theme: A
 keyword: "kintone add field to app"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: f2054dfe9fee74633302994eb059c053462d3b00
 translated_at: 2026-11-05T17:31:21-05:00

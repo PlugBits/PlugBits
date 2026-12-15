@@ -7,7 +7,7 @@ date: 2026-11-13
 theme: B
 keyword: "kintone track equipment installation schedule"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: c0f80767399c367c01f749f3d7341855d2b90d04
 translated_at: 2026-11-13T17:31:13-05:00

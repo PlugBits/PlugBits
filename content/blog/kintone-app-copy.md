@@ -6,7 +6,7 @@ date: 2026-10-29
 theme: A
 keyword: kintone アプリ 複製 方法
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

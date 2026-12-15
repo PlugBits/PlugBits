@@ -6,7 +6,7 @@ date: 2026-11-16
 theme: A
 keyword: kintone モバイル pc版 表示
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

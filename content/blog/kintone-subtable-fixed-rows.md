@@ -6,7 +6,7 @@ date: 2026-11-11
 theme: A
 keyword: kintone サブテーブル 行数 固定
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

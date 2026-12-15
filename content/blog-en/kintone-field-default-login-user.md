@@ -7,7 +7,7 @@ date: 2026-11-05
 theme: A
 keyword: "kintone set login user as default value"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 57ba2964919ac886b821b6a69845c4f2978ee7a0
 translated_at: 2026-11-06T17:30:47-05:00

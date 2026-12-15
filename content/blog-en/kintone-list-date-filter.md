@@ -7,7 +7,7 @@ date: 2026-11-06
 theme: A
 keyword: "kintone compare two date fields in list filter"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 4601801e7c72daab44e51bf6f79e09cfc0a4dd98
 translated_at: 2026-11-07T17:31:57-05:00

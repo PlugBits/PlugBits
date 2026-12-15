@@ -7,7 +7,7 @@ date: 2026-11-11
 theme: A
 keyword: "kintone filter records with attachments"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: ac98bb72609f56ea4cb9885ced0d5e81b8cf06c4
 translated_at: 2026-11-11T17:31:43-05:00

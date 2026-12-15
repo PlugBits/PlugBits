@@ -7,7 +7,7 @@ date: 2026-11-12
 theme: B
 keyword: "kintone equipment maintenance history by machine"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 9ded6a212902b3b8de8621ef90af58da2f8bc3b0
 translated_at: 2026-11-12T17:31:57-05:00

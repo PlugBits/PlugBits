@@ -7,7 +7,7 @@ date: 2026-11-10
 theme: A
 keyword: "kintone calculated field error"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: db3c24771a8393894bc61abce386b85bcbfee91f
 translated_at: 2026-11-10T17:31:52-05:00

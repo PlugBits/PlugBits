@@ -6,7 +6,7 @@ date: 2026-11-05
 theme: A
 keyword: kintone プロセス管理 条件分岐
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

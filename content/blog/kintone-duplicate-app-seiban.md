@@ -6,7 +6,7 @@ date: 2026-11-02
 theme: B
 keyword: kintone 製番ごとに アプリ 複製
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

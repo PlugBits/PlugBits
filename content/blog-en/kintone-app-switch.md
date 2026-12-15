@@ -7,7 +7,7 @@ date: 2026-10-20
 theme: A
 keyword: "kintone switch between apps quickly"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: e0b13e91dce218a342094b3f6eb9a9f9bbd5a068
 translated_at: 2026-11-08T17:31:02-05:00

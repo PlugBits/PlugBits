@@ -7,7 +7,7 @@ date: 2026-10-31
 theme: A
 keyword: "kintone default value not applied"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 37a01fc51709de945888e9fe98b045b5fe99ef94
 translated_at: 2026-11-02T17:31:18-05:00

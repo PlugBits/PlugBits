@@ -6,7 +6,7 @@ date: 2026-10-29
 theme: A
 keyword: kintone csv 出力できない
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

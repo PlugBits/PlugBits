@@ -7,7 +7,7 @@ date: 2026-11-09
 theme: B
 keyword: "kintone lookup field not updating"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 4685d072d844d1bb66fa657b28acbc54a0e04a55
 translated_at: 2026-11-09T17:32:52-05:00

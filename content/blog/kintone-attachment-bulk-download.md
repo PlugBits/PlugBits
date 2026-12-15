@@ -6,7 +6,7 @@ date: 2026-11-06
 theme: A
 keyword: kintone 添付ファイル 一括ダウンロード
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 

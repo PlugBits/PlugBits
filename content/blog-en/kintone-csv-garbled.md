@@ -7,7 +7,7 @@ date: 2026-10-27
 theme: A
 keyword: "kintone csv garbled text in excel"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: e61e2d7d22b3305b199cc43a3cc0ca0ee65d6a80
 translated_at: 2026-10-29T18:30:27-04:00

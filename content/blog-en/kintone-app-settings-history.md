@@ -7,7 +7,7 @@ date: 2026-11-04
 theme: A
 keyword: "kintone app settings change history"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 1af315cbe68039d6c22d489505f7c39e766258c5
 translated_at: 2026-11-06T17:30:20-05:00

@@ -7,7 +7,7 @@ date: 2026-11-13
 theme: A
 keyword: "kintone related records field list view"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: e870d00e55e32192aa12d47cdd1f3b878ab5de8e
 translated_at: 2026-11-13T17:31:42-05:00

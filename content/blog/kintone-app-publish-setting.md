@@ -6,7 +6,7 @@ date: 2026-11-04
 theme: A
 keyword: kintone アプリ 公開 非公開
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 
