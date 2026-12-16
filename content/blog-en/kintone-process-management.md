@@ -7,7 +7,7 @@ date: 2026-10-27
 theme: B
 keyword: "kintone track work order process status"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 0bbfa191c330f1d521695e79aa327dc57c1dfbbd
 translated_at: 2026-10-29T18:32:39-04:00

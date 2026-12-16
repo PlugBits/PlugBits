@@ -7,7 +7,7 @@ date: 2026-10-20
 theme: B
 keyword: "kintone drawing management"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: d3633604d10c5781cf1106045f8fa748c917d7d4
 translated_at: 2026-11-08T17:32:38-05:00
