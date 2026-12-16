@@ -7,7 +7,7 @@ date: 2026-10-28
 theme: A
 keyword: "kintone prevent duplicate field values"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 2620f4f9d43128edca835fcefa6b2d39678060d9
 translated_at: 2026-10-30T18:31:52-04:00
