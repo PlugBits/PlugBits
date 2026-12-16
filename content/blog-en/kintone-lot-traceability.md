@@ -7,7 +7,7 @@ date: 2026-11-10
 theme: B
 keyword: "kintone lot traceability"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: 33851df273e25a785f01dfd8979ac9c53cf92232
 translated_at: 2026-11-10T17:32:13-05:00
