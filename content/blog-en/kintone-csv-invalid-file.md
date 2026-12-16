@@ -7,7 +7,7 @@ date: 2026-10-28
 theme: A
 keyword: "kintone csv file contents are invalid"
 product: none
-approved: true
+approved: false
 reviewed: true
 translated_from_sha1: fb17ce8bc3e28c7789e06ef3c0b160af4bab607a
 translated_at: 2026-10-30T18:31:09-04:00

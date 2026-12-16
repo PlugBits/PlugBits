@@ -6,7 +6,7 @@ date: 2026-10-28
 theme: A
 keyword: kintone csv ファイルの内容が不正です
 product: none
-approved: true
+approved: false
 reviewed: true
 ---
 
